@@ -1,0 +1,18 @@
+@import "tailwindcss";
+*{
+    font-family: "Titillium Web", sans-serif;
+}
+
+@keyframes scroll-row {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.scroll-animation {
+  animation: scroll-row 18s linear infinite;
+}
+
